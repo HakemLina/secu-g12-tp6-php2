@@ -40,21 +40,23 @@
                 <th>Nom</th>
                 <th>Prenom</th>
                 <th>Points</th>
-                <th>Select</th>
             </tr>
          
-            //slide 27: php mélangé a du html
+        
             <?php 
+            //slide 27: php mélangé a du html
             //slide 69: boucle for 
+            //slide 61: type primitif echo
+            //slide 81: envoi et recuperation de données avec get
             for ($i = 0; $i < $nbrLignes; $i++) {
             ?>
                 <tr class="row">
-                    //slide 61: type primitif echo
+                    
                     <td class="col_number"><?php echo $i + 1; ?></td>
                     <td class="col_text"><?php echo htmlspecialchars($persons[$i]['nom']); ?></td>
                     <td class="col_text"><?php echo htmlspecialchars($persons[$i]['prenom']); ?></td>
                     <td class="col_number"><?php echo $persons[$i]['points']; ?></td>
-                    <td class="col_chkbox"><input type="checkbox" /></td>
+                    
                 </tr>
                  <?php
             } // fin du for  
@@ -69,7 +71,7 @@
         </div>
 
        <div id="container_btn">
-           //slide 81: envoi et recuperation de données avec get
+           
             <form action="dataJson.php" method="get">
                 <button type="submit" class="btn-consol">Console Tableau</button>
             </form>
